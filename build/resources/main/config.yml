@@ -1,0 +1,14 @@
+round-duration-seconds: 120
+lives: 1
+
+item-pool:
+  - DIRT
+  - COBBLESTONE
+  - OAK_LOG
+  - APPLE
+  - FEATHER
+  - COAL
+  - STRING
+  - IRON_INGOT
+  - WHEAT
+  - SAND
